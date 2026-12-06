@@ -24,3 +24,4 @@
 | 2026-12-06 | เจ้าของยืนยัน: ICON STAR ขายให้โรงงานภายนอกแล้ว — อัปเดต business.md และชิ้นที่ 7 ใน plan W50 | 01-knowledge/business.md, 04-weeks/2026-W50/plan.md |
 | 2026-12-06 | ผลิตงาน W50 ครบ 8 ชิ้น (Step 6–8) + ภาพ AI 2 ภาพ (Canva) → 04-weeks/2026-W50/, 02-assets/ai-generated/ | 04-weeks/2026-W50/ |
 | 2026-12-06 | บันทึกความหมาย DIN4102 Class B2 (ติดไฟได้ระดับปกติ) ลง business.md + กติกาห้ามเขียน "ไม่ลามไฟ/กันไฟ/ไม่ติดไฟ/Fire Retardant" กับ ICON STAR; เพิ่มรายการตรวจใน Step 8 ของสกิล — อนุมัติโดยเจ้าของ | 01-knowledge/business.md, .claude/skills/content-team/SKILL.md |
+| 2026-12-06 | รับรูปหลังคาสนิม 6 รูป: เลือก R01 ให้ชิ้นที่ 4 (รอยืนยันสิทธิ์รูป), แบนเนอร์บลูสโคป/อินโฟกราฟิกแบรนด์อื่นห้ามใช้ | 02-assets/site/2026-12-06-rust/, 04-weeks/2026-W50/04-…, review.md |
